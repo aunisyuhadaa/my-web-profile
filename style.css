@@ -129,6 +129,7 @@ label{
 
 input[type="text"],
 input[type="email"],
+input[type="tel"],
 select,
 textarea{
     width:100%;
@@ -177,15 +178,6 @@ textarea:focus {
 .btn-reset:hover {
  background-color: #475569;
 }
-
-input[type="tel"] {
-    width:100%;
-    padding:10px;
-    margin-top:5px;
-    margin-bottom:15px;
-    border:1px solid #cbd5e1;
-    border-radius:5px;
-
 
 
 
