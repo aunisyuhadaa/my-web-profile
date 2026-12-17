@@ -17,19 +17,21 @@
       </nav>
     </header>
 
-    <!-- 2.CONTACT FROM SECTION -->
+    <!-- 2.CONTACT FORM SECTION -->
     <section>
       <h2>Contact Me</h2>
       <p>Please fill in the form below to send a message or inquiry.</p>
 
-      <form action="#" method="post">
+      <form id="contactForm" action="#" method="post" novalidated>
       <label for="fullname">Full Name:</label>
       <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
 
       <label for="email">Email Address:</label>
       <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        
       <label for="phone">Phone Number:</label>
       <input type="tel" id="phone" name="phone" placeholder="phone" required>
+
       <label for="purpose">Purpose of Contact:</label>
       <select id="purpose" name="purpose">
       <option value="general">General Inquiry</option>
@@ -39,12 +41,15 @@
         
       <label for="message">Message:</label>
       <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      
       <button type="submit" class="btn-submit">Send Message</button>
       <button type="reset" class="btn-reset">Clear Form</button>
     </form>
-    </section>
 
-  <section>
+      <!-- Confirmation or error message will appear here -->
+      <div id="formMessage" role="status"></div>
+    </section>
+    
     <h2>Direct Information</h2>
     <ul>
       <li><strong>Location:</strong> Arau,Perlis</li>
@@ -56,5 +61,8 @@
     <footer>
       <P>&copy; 2026 AUNISYUHADA. All Rights Reserved.</P> 
     </footer>
+
+    <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
   </body>
   </html>
