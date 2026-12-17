@@ -178,6 +178,14 @@ textarea:focus {
 .btn-reset:hover {
  background-color: #475569;
 }
+.direct-info {
+    max-width:900px;
+        width: 90%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+}
 /* 9. JAVASCRIPT FEEDBACK MESSAGES */
 #formMessage {
  margin-top: 18px;
