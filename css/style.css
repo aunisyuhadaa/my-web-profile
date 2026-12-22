@@ -1,4 +1,3 @@
-CSS
 
 /* 1. PAGE BASE STYLING */
 body{
@@ -6,7 +5,7 @@ body{
     margin: 0;
     padding: 0;
     background-color: #f4f6f9;
-    color:#f4f6f9;
+    color:#1e293b;
 }
 
 /*2. HEADER & NAVIGATION BAR */
