@@ -1,4 +1,4 @@
-JavaScript
+
 //1. Select HTML elements from the page
 const contactForm= document.getElementByld("contactForm");
 const messageBox= document.getElementByld("formMessage");
